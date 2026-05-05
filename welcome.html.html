@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart to do list</title>
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&display=swap');
+      
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            font-family: "Fira Sans Condensed", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  background-color:   rgb(247, 223, 227);
+
+        }
+
+        .heading{
+         text-align: left;
+         background-image: linear-gradient( to left,rgba(168, 99, 160, 0.79), rgb(180, 128, 154) );
+         padding: 15px 23px;
+         font-size: 2.3rem;
+         font-style: bolder;
+         font-family: "Fira Sans Condensed", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  text-shadow:
+    -1px -1px 0 rgb(249, 249, 247),
+     1px -1px 0 rgb(249, 249, 247),
+    -1px  1px 0 rgb(249, 249, 247),
+     1px  1px 0 rgb(249, 249, 247);
+}
+        
+
+        .heading .one{
+            color: rgb(93, 8, 110);
+        }
+        .heading .two{
+            color:rgb(120, 73, 105);
+        }
+        .heading .three{
+            color: rgb(128, 13, 103);
+        }
+
+    
+    .hero {
+  width: 100%;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-image: url(pinky.jpg);
+  background-size: cover;
+}
+
+.hero-content {
+  width: 90%;
+  max-width: 1200px;
+  display:inline-block;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding-left: 80px;
+}
+
+/* LEFT SIDE TEXT */
+.hero-content h1 {
+  font-family: "Fira Sans Condensed", sans-serif;
+}
+
+.first {
+  font-size: 3.7rem;
+  font-weight: 800;
+  color: #333;
+  margin-top: -60px;
+}
+
+.four {
+  display: block;          /* 👈 neeche aa jayega */
+  margin-top: 10px;        /* 👈 thora gap */
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: rgb(128, 13, 103); /* accent color */
+  padding-left: 180px;
+}
+
+
+/* BUTTON */
+.hero-content button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 25px;
+  background-color: rgb(173, 103, 147);
+  cursor: pointer;
+  margin-left: 160px;
+  margin-top: 40px;
+}
+
+.hero-content button a {
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.image{
+   padding-right: 80px;
+}
+
+
+/* RIGHT SIDE IMAGE */
+.image img {
+  width:890px;
+  max-width: 100%;
+}
+
+.footer {
+  background: linear-gradient(135deg, #37142b, #7c4f5f, #62304a);
+  padding: 50px 20px;
+  color: #f085ae;
+  text-align: center;
+ 
+}
+
+.footer-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Logo styling */
+.footer .logo {
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.footer .one {
+  color: #00e5ff;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.footer .two {
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+
+.footer .three {
+  color: #ffcc70;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Links */
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.footer ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.footer ul li a:hover {
+  color: #e8a8ea;
+}
+
+/* Email */
+.footer .Email {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #dddddd;
+}
+
+/* Rights reserved */
+.footer .rights {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #aaaaaa;
+  border-top: 1px solid #ffffff30;
+  padding-top: 10px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="heading">
+        <span class="one">Smart</span> -<span class="two"> to </span> -<span class="three"> do list</span>
+    </div>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1 class="first">Manage your tasks efficiently    </h1>
+                <span class="four">with us!</span>
+ 
+           <!-- Change "Get Started" button link: -->
+<button class="get-btn">
+    <a href="login.php">Get Started</a>  <!-- Ya to login.php pe jaye -->
+    <!-- Ya fir: <a href="dashboard.php">Get Started</a> agar direct demo chahiye -->
+</button>
+    </div>
+        <div class="image">
+            <img src="taskss.png">
+        </div>
+  </div>
+</section>
+
+<section class="footer">
+  <div class="footer-content">
+    <h2 class="logo">
+      <span class="one">Smart</span> -
+      <span class="two">to</span> -
+      <span class="three">do list</span>
+    </h2>
+
+    <ul>
+      <li><a href="ourstory.html">OUR STORY</a></li>
+      <li><a href="testimonials.html">TESTIMONIALS</a></li>
+      <li><a href="dashboard.php">DASHBOARD</a></li>
+    </ul>
+
+    <p class="Email"><strong>EMAIL:</strong> smart_to_do@gmail.com</p>
+
+    <!-- Added line -->
+    <p class="rights">© 2026 Smart To Do List. All Rights Reserved.</p>
+  </div>
+</section>
+
+
+
+</body>
+</html>

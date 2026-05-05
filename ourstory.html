@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Story</title>
+  <link rel="stylesheet" href="css/style.css">
+
+<style>
+
+  @import url('https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&display=swap');
+/* Reset some default styles for consistency */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  font-family: "Fira Sans Condensed", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  background-color:   rgb(247, 223, 227);
+  color: #332222;
+  line-height: 1.6;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Header styles */
+.heading {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  color: #674545;
+}
+
+/* Content section styles */
+.content {
+  background-color: #fcedf2;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content h2 {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+  color: #3e2128;
+  border-bottom: 2px solid #472531;
+  padding-bottom: 5px;
+}
+
+.content p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  text-align: justify;
+   font-family: "Fira Sans Condensed", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+span{
+  color: #441c20;
+  font-weight: 500;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+  
+  .heading {
+    font-size: 2em;
+  }
+  
+  .content {
+    padding: 20px;
+  }
+  
+  .content h2 {
+    font-size: 1.5em;
+  }
+  
+  .content p {
+    font-size: 1em;
+  }
+}
+
+/* Footer styles */
+.footer {
+  background: linear-gradient(135deg, #37142b, #7c4f5f, #62304a);
+  padding: 50px 20px;
+  color: #f085ae;
+  text-align: center;
+   margin-left: -500px;
+  margin-right: -456px;
+  margin-bottom: -45px;
+  margin-top: 400px;
+ 
+}
+
+.footer-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Logo styling */
+.footer .logo {
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.footer .one {
+  color: #00e5ff;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.footer .two {
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+
+.footer .three {
+  color: #ffcc70;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Links */
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.footer ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.footer ul li a:hover {
+  color: #e8a8ea;
+}
+
+/* Email */
+.footer .Email {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #dddddd;
+}
+
+/* Rights reserved */
+.footer .rights {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #aaaaaa;
+  border-top: 1px solid #ffffff30;
+  padding-top: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<header class="heading">Our Story</header>
+
+<section class="content">
+  <h2>Why Smart To-Do List?</h2>
+  <p>
+    Smart To-Do List was created to help users manage their daily tasks in a simple and efficient way.
+It allows users to add, edit, and mark tasks as completed without requiring any login.
+The platform provides free access so anyone can use it easily.
+Users can organize their work and stay productive throughout the day.
+Optional reminders help users remember important tasks on time.
+The goal of this project is to make task management easy, fast, and stress-free.
+  </p>
+
+  <h2>Our Mission</h2>
+  <p>
+    Our goal is to simplify task management using modern web technologies.
+This project is designed to be fast, user-friendly, and easy to use.
+It helps users plan their daily activities in an organized way.
+By using modern web tools, the system works smoothly on all devices.
+Users can manage tasks efficiently without facing technical complexity.
+The main focus is to improve productivity and save users’ time.
+  </p>
+
+  <h2>Technologies Used</h2>
+  <p><b>HTML</b> is used to create the basic structure of the <span>"Smart To-Do List"</span>.
+<b>CSS</b> is used to design the layout and make the interface attractive and user-friendly.
+<b>JavaScript</b> is used to add functionality such as adding, editing, and deleting tasks.
+<b>Local Storage</b> is used to store tasks in the browser without any login.
+This allows users to save their tasks even after refreshing the page.
+The <b>Voice Recognition API</b>  is used to add tasks using voice commands.</p>
+</section>
+
+<section class="footer">
+  <div class="footer-content">
+    <h2 class="logo">
+      <span class="one">Smart</span> -
+      <span class="two">to</span> -
+      <span class="three">do list</span>
+    </h2>
+
+    <ul>
+      <li><a href="ourstory.html">OUR STORY</a></li>
+      <li><a href="testimonials.html">TESTIMONIALS</a></li>
+      <li><a href="dashboard.php">DASHBOARD</a></li>
+    </ul>
+
+    <p class="Email"><strong>EMAIL:</strong> smart_to_do@gmail.com</p>
+
+    <!-- Added line -->
+    <p class="rights">© 2026 Smart To Do List. All Rights Reserved.</p>
+  </div>
+</section>
+
+</body>
+</html>

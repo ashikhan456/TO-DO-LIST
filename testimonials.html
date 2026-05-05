@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Testimonials</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9eaf0;
+   font-family: "Fira Sans Condensed", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+    }
+
+    .heading {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 40px;
+      color: #47202d;
+      margin-top: 40px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 80px;
+      
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      max-width: 300px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card p {
+      font-size: 1.1em;
+      margin-bottom: 10px;
+       font-family: "Fira Sans Condensed", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+    }
+
+    .card strong {
+      color: #3d081d;
+    }
+
+    @media (max-width: 768px) {
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .heading {
+        font-size: 2em;
+      }
+    }
+
+    .footer {
+      background: linear-gradient(135deg, #37142b, #7c4f5f, #62304a);
+      padding: 50px 20px;
+      color: #f085ae;
+      text-align: center;
+      margin-top: auto;
+}
+    
+
+    .footer-content {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .logo {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .one { color: #00e5ff; font-weight: bold; }
+    .two { color: #fff; }
+    .three { color: #ffcc70; font-weight: bold; }
+
+    .footer ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 25px 0;
+    }
+
+    .footer ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 18px;
+    }
+
+    .footer ul li a:hover {
+      color: #e8a8ea;
+    }
+
+    .Email {
+      font-size: 14px;
+      margin-top: 15px;
+    }
+
+    .rights {
+      font-size: 12px;
+      margin-top: 10px;
+      border-top: 1px solid #ffffff30;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="heading">Testimonials</header>
+
+  <section class="cards">
+    <div class="card">
+      <p>“This app really helped me organize my studies.”</p>
+      <strong>— Ayesha, Student</strong>
+    </div>
+
+    <div class="card">
+      <p>“Simple and easy to use. Love the voice feature!”</p>
+      <strong>— Ali, Freelancer</strong>
+    </div>
+
+    <div class="card">
+      <p>“Best task manager for daily use.”</p>
+      <strong>— Sara, Developer</strong>
+    </div>
+
+    <div class="card">
+      <p>“This app really helped me organize my studies.”</p>
+      <strong>— Ayesha, Student</strong>
+    </div>
+
+    <div class="card">
+      <p>“Simple and easy to use. Love the voice feature!”</p>
+      <strong>— Ali, Freelancer</strong>
+    </div>
+
+    <div class="card">
+      <p>“Best task manager for daily use.”</p>
+      <strong>— Sara, Developer</strong>
+    </div>
+  </section>
+
+  <section class="footer">
+    <div class="footer-content">
+      <h2 class="logo">
+        <span class="one">Smart</span> -
+        <span class="two">to</span> -
+        <span class="three">do list</span>
+      </h2>
+
+      <ul>
+        <li><a href="ourstory.html">OUR STORY</a></li>
+        <li><a href="testimonials.html">TESTIMONIALS</a></li>
+        <li><a href="dashboard.php">DASHBOARD</a></li>
+      </ul>
+
+      <p class="Email"><strong>EMAIL:</strong> smart_to_do@gmail.com</p>
+      <p class="rights">© 2026 Smart To Do List. All Rights Reserved.</p>
+    </div>
+  </section>
+
+</body>
+</html>
